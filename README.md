@@ -10,7 +10,7 @@
 | 3-screen annotated wireframes | [figma-screens.pdf](figma-screens.pdf) and Figma link: [FIGMA_LINK_HERE]((https://eagle-mono-01513900.figma.site))) |
 | 1-page write-up (features, prioritization, metrics) | [writeup.pdf](writeup.pdf) |
 | Bonus: dev action items | [dev-action-items.md](dev-action-items.md) |
-| 3-minute video | VIDEO_LINK_HERE |
+| 3-minute video |[ VIDEO_LINK_HERE ](https://www.loom.com/share/adcbc8249d924f939b04976250e74e4c)|
 
 ## Approach in brief
 1. **Cases, not alerts:** group by root cause.
