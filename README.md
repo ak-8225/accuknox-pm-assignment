@@ -7,7 +7,7 @@
 | Deliverable | File |
 |---|---|
 | Problem statement and persona | [problem-persona.md](problem-persona.md) |
-| 3-screen annotated wireframes | [figma-screens.pdf](figma-screens.pdf) and Figma link: [FIGMA_LINK_HERE]((https://eagle-mono-01513900.figma.site))) |
+| 3-screen annotated wireframes | [figma-screens.pdf](figma-screens.pdf) and Figma link: [[FIGMA_LINK_HERE]((https://eagle-mono-01513900.figma.site)))](https://www.figma.com/make/qi7yNgFi0VlSyrHt7I5BFh/AccuKnox-Alert-Triage-Prototype?t=0a9VV3DBAVENZTq5-1) |
 | 1-page write-up (features, prioritization, metrics) | [writeup.pdf](writeup.pdf) |
 | Bonus: dev action items | [dev-action-items.md](dev-action-items.md) |
 | 3-minute video |[ VIDEO_LINK_HERE ](https://www.loom.com/share/adcbc8249d924f939b04976250e74e4c)|
